@@ -21,7 +21,7 @@
     "mobx-react": "^5.2.3",
     "moment": "^2.29.4",
     "prop-types": "^15.6.1",
-    "react": "^16.4.2",
+    "react": "^19.2.8",
     "react-app-rewire-hot-loader": "^1.0.1",
     "react-dom": "^16.4.2",
     "react-dropzone": "^4.3.0",
