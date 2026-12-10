@@ -22,7 +22,7 @@
     "moment": "^2.29.4",
     "prop-types": "^15.6.1",
     "react": "^16.4.2",
-    "react-app-rewire-hot-loader": "^1.0.1",
+    "react-app-rewire-hot-loader": "^2.0.1",
     "react-dom": "^16.4.2",
     "react-dropzone": "^4.3.0",
     "react-hot-loader": "^4.3.3",
