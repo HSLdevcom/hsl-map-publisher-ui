@@ -19,7 +19,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Cypress run
-        uses: cypress-io/github-action@f790eee7a50d9505912f50c2095510be7de06aa7  # v6.10.9
+        uses: cypress-io/github-action@0ed14f5d30c4ad6e5e8ffb6f57dbb69150137a3f  # v7.4.10
         env:
           CYPRESS_BASE_URL: https://dev.kartat.hsl.fi/julkaisin
           CYPRESS_API_URL: https://dev.kartat.hsl.fi/julkaisin-api
