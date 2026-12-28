@@ -1,4 +1,4 @@
-FROM hsldevcom/infodevops-docker-base-images:1.1.0-24-node AS builder
+FROM hsldevcom/infodevops-docker-base-images:1-24-node AS builder
 
 ENV WORK=/opt/publisher
 # Cypress is only used for local/e2e testing; skip its binary download in image builds.
